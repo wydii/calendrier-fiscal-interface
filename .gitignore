@@ -1,0 +1,50 @@
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Bytecode & cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / build (hatch, setuptools, etc.)
+dist/
+build/
+*.egg-info/
+*.egg
+wheels/
+pip-wheel-metadata/
+
+# Outils de test & couverture
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+.hypothesis/
+
+# Typage & linters (fichiers locaux)
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Éditeurs & OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Variables d’environnement locales
+.env
+.env.*
+!.env.example
+
+# Sorties / exports générés en local (optionnel : décommenter si besoin)
+# *.csv
